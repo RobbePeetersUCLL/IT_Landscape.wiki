@@ -9,5 +9,18 @@ Nadat we klaar zijn met het installeren van Docker Desktop, en het programma ops
 ![Docker_startup](https://github.com/user-attachments/assets/41cd2904-9302-4fb0-8d27-998813d7d7de)
 
 ### 1. Dashboard
-zoals je kunt zien in de foto heb ik de pagina in twee stukken opgedeeld, het eerste is het bovenste stuk. Dit is een lijst van alle containers en wat basis info, zoals de naam, de id, hoeveel van de CPU ze opgebruiken, ...
+Zoals je kunt zien in de foto heb ik de pagina in twee stukken opgedeeld, het eerste is het bovenste stuk. Dit is een lijst van alle containers en wat basis info, zoals de naam, de id, hoeveel van de CPU ze opgebruiken, ...
 Met de Search bar kan je ook gemakkelijk opzoek naar een specifieke container. 
+
+### 2. De Terminal
+Daarjuist hadden we al gezien hoe dat we de terminal moesten openen. Je hebt de terminal nodig voor containers op te starten, dit doe je aan de hand van een commando. 
+`docker run -dp 80:80 docker/getting-started`
+Dit commando kunnen we in 4 stukken opdelen:
+1. `docker run` de prefix om aan te geven dat je een docker container wilt runnen/opstarten
+2. `-d` in het voorbeeld is dit stuk gemixt met het volgende stuk. Dit stuk geeft aan dat je de container in gedetacheerde modus wilt runnen.
+3. `-p 80:80` dient om de link tussen de poorten van de host en de container aan te geven zodat die geopend in de browser kan worden.
+4. `docker/getting-started` geeft aan welke image er moet worden gebruikt. Hiervoor moeten we naar de volgende pagina in het dashboard gaan waar we de images kunnen vinden. In het geval van het voorbeeld noemt de image getting-started.
+
+![image](https://github.com/user-attachments/assets/a8ca5bbb-c26b-4424-baa0-ca7a3ff7181f)
+De rest van de pagina's in Docker Desktop zijn nu nog niet van belang.
+
