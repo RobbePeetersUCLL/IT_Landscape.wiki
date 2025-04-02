@@ -8,3 +8,6 @@ Nadat we klaar zijn met het installeren van Docker Desktop, en het programma ops
 
 ![Docker_startup](https://github.com/user-attachments/assets/41cd2904-9302-4fb0-8d27-998813d7d7de)
 
+### 1. Dashboard
+zoals je kunt zien in de foto heb ik de pagina in twee stukken opgedeeld, het eerste is het bovenste stuk. Dit is een lijst van alle containers en wat basis info, zoals de naam, de id, hoeveel van de CPU ze opgebruiken, ...
+Met de Search bar kan je ook gemakkelijk opzoek naar een specifieke container. 
