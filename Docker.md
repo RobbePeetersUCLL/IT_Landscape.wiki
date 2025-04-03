@@ -24,3 +24,5 @@ Dit commando kunnen we in 4 stukken opdelen:
 ![image](https://github.com/user-attachments/assets/a8ca5bbb-c26b-4424-baa0-ca7a3ff7181f)
 De rest van de pagina's in Docker Desktop zijn nu nog niet van belang.
 
+## Dockerfile
+In de vorige stukken hebben we gezien he wat containers zijn en hoe we die kunnen opstarten. Maar we moeten natuurlijk ook containers kunnen aanmaken en updaten. 
