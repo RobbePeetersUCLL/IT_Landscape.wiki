@@ -48,4 +48,4 @@ Wanneer dit allemaal klaar is kunnen we zoals eerder gezien de nieuwe versie ter
 
 ![image](https://github.com/user-attachments/assets/618eb067-1e0e-4d80-8f66-ddd42b642398)
 
-
+## Docker Compose
