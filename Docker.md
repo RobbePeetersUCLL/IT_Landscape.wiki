@@ -25,10 +25,20 @@ Dit commando kunnen we in 4 stukken opdelen:
 De rest van de pagina's in Docker Desktop zijn nu nog niet van belang.
 
 ## Dockerfile
-In de vorige stukken hebben we gezien he wat containers zijn en hoe we die kunnen opstarten. Maar we moeten natuurlijk ook containers kunnen aanmaken en updaten. 
+In de vorige stukken hebben we gezien he wat containers zijn en hoe we die kunnen opstarten. Maar we moeten natuurlijk ook containers kunnen aanmaken en updaten. Hiervoor hebben we eerst een project nodig, wanneer we dit hebben moeten we in die file een nieuw bestand toevoegen genaamd Dockerfile.
+
+In de dockerfile hebben we volgende inhoud geplaatst:
+`FROM node:18-alpine`
+`WORKDIR /app`
+`COPY . .`
+`RUN yarn install --production`
+`CMD ["node", "src/index.js"]`
+
 ![image](https://github.com/user-attachments/assets/3eca10cc-f063-4dac-9444-a00b82048ccf)
 
-![image](https://github.com/user-attachments/assets/75a91c6f-10a5-4ccd-bc81-3b01495f5a89)
+na dat we deze file hebben aangemaakt en opgeslagen kunnen we terug naar Docker Desktop gaan. Daarin openen we terug de terminal en gaan we naar de directory van de app. Hier voeren we dan volgend commando uit `docker build -t getting-started .`. De `docker build` is nodig om aan te geven dat we een nieuwe docker afbeelding zullen maken. de `-t getting-started` geeft een naam, namelijk getting-started aan de image, zodat we gemakkelijk naar onze image kunnen wijzen. En de `.` op het einde van het commando geeft aan dat de files in de huidige directory moeten worden gebruikt voor de aanmaak van de image van de container.
 
-![image](https://github.com/user-attachments/assets/a61791e9-f1e9-4856-a5e1-8a5d029c94ca)
+![image](https://github.com/user-attachments/assets/8444a1d1-381b-423d-ae1f-9adddbff49ee)
+
+Nu alles klaar is met te downloaden kunnen we zoals we eerder hadden gezien de docker image terug opstarten.
 
