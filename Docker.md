@@ -26,3 +26,9 @@ De rest van de pagina's in Docker Desktop zijn nu nog niet van belang.
 
 ## Dockerfile
 In de vorige stukken hebben we gezien he wat containers zijn en hoe we die kunnen opstarten. Maar we moeten natuurlijk ook containers kunnen aanmaken en updaten. 
+![image](https://github.com/user-attachments/assets/3eca10cc-f063-4dac-9444-a00b82048ccf)
+
+![image](https://github.com/user-attachments/assets/75a91c6f-10a5-4ccd-bc81-3b01495f5a89)
+
+![image](https://github.com/user-attachments/assets/a61791e9-f1e9-4856-a5e1-8a5d029c94ca)
+
