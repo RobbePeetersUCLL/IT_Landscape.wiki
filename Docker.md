@@ -42,3 +42,10 @@ na dat we deze file hebben aangemaakt en opgeslagen kunnen we terug naar Docker 
 
 Nu alles klaar is met te downloaden kunnen we zoals we eerder hadden gezien de docker image terug opstarten.
 
+### Dockerfile updaten
+Apps moeten ook worden geüpdatet, wanneer er nieuwe stukken code toegevoegd is moeten we de container eerst opnieuw aanmaken. Voordat we dat kunnen doen moeten we eerst de vorige versie verwijderen. Hiervoor hebben we do container ID nodig, wanneer je `docker ps` dit toont all de containers die actief zijn. Nu dat we de ID hebben kunnen we de container stoppen aan de hand van `docker stop <the-container-id>` waarbij `<the-container-id>` ingevuld zal worden met de ID die we daarnet gevonden hadden. Wanneer we de container hebben gestopt kunnen we het ook verwijderen met het commando `docker rm <the-container-id>`
+Wanneer dit allemaal klaar is kunnen we zoals eerder gezien de nieuwe versie terug aanmaken en opstarten.
+
+![image](https://github.com/user-attachments/assets/618eb067-1e0e-4d80-8f66-ddd42b642398)
+
+
