@@ -11,18 +11,16 @@ Dit downloadt een bestand genaamd Docker Desktop Installer.exe. Zodra dit bestan
 ![image](https://github.com/user-attachments/assets/f42bb102-9c5a-46ae-9403-b651155f368e)
 ![image](https://github.com/user-attachments/assets/57aa63d3-cfa3-443b-aeb1-09f69eaf13ee)
 
-
-
-## Docker Desktop
+# Docker Desktop
 Nadat we klaar zijn met het installeren van Docker Desktop, en het programma opstarten komen we uit op de volgende pagina, hierbij is de terminal normaal nog gesloten. De terminal kan geopende of gesloten worden met de knop Terminal die op de pagina beneden rechts gevonden kan worden. 
 
 ![Docker_startup](https://github.com/user-attachments/assets/41cd2904-9302-4fb0-8d27-998813d7d7de)
 
-### 1. Dashboard
+## 1. Dashboard
 Zoals je kunt zien in de foto heb ik de pagina in twee stukken opgedeeld, het eerste is het bovenste stuk. Dit is een lijst van alle containers en wat basis info, zoals de naam, de id, hoeveel van de CPU ze opgebruiken, ...
 Met de Search bar kan je ook gemakkelijk opzoek naar een specifieke container. 
 
-### 2. De Terminal
+## 2. De Terminal
 Daarjuist hadden we al gezien hoe dat we de terminal moesten openen. Je hebt de terminal nodig voor containers op te starten, dit doe je aan de hand van een commando. 
 `docker run -dp 80:80 docker/getting-started`
 Dit commando kunnen we in 4 stukken opdelen:
@@ -34,7 +32,7 @@ Dit commando kunnen we in 4 stukken opdelen:
 ![image](https://github.com/user-attachments/assets/a8ca5bbb-c26b-4424-baa0-ca7a3ff7181f)
 De rest van de pagina's in Docker Desktop zijn nu nog niet van belang.
 
-## Dockerfile
+# Dockerfile
 In de vorige stukken hebben we gezien he wat containers zijn en hoe we die kunnen opstarten. Maar we moeten natuurlijk ook containers kunnen aanmaken en updaten. Hiervoor hebben we eerst een project nodig, wanneer we dit hebben moeten we in die file een nieuw bestand toevoegen genaamd Dockerfile.
 
 In de dockerfile hebben we volgende inhoud geplaatst:
@@ -52,10 +50,10 @@ na dat we deze file hebben aangemaakt en opgeslagen kunnen we terug naar Docker 
 
 Nu alles klaar is met te downloaden kunnen we zoals we eerder hadden gezien de docker image terug opstarten.
 
-### Dockerfile updaten
+## Dockerfile updaten
 Apps moeten ook worden geüpdatet, wanneer er nieuwe stukken code toegevoegd is moeten we de container eerst opnieuw aanmaken. Voordat we dat kunnen doen moeten we eerst de vorige versie verwijderen. Hiervoor hebben we do container ID nodig, wanneer je `docker ps` dit toont all de containers die actief zijn. Nu dat we de ID hebben kunnen we de container stoppen aan de hand van `docker stop <the-container-id>` waarbij `<the-container-id>` ingevuld zal worden met de ID die we daarnet gevonden hadden. Wanneer we de container hebben gestopt kunnen we het ook verwijderen met het commando `docker rm <the-container-id>`
 Wanneer dit allemaal klaar is kunnen we zoals eerder gezien de nieuwe versie terug aanmaken en opstarten.
 
 ![image](https://github.com/user-attachments/assets/618eb067-1e0e-4d80-8f66-ddd42b642398)
 
-## Docker Compose
+# Docker Compose
