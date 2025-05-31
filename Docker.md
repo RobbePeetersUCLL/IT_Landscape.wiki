@@ -1,7 +1,17 @@
 # Inleiding
 Docker werd oorspronkelijk gepubliceerd door Solomon Hykes op 20 maart 2013, maar de eerste stabiele versie verscheen op 18 april. Voordat we kunnen verdiepen in Docker, moeten we eerst te weten komen wat containers zijn. Een container is een geïsoleerde systeem gedraaid vanuit het besturing systeem. Hierdoor kunnen applicaties consistent worden uitgevoerd ongeacht het besturing systeem.
 
-Om deze containers te kunnen beheren maken we gebruik van Docker. Docker Desktop is de Docker tool die we in deze wiki als voorbeeld grebruiken. Maar voordat we verder kunnen gaan, moet Dock Desktop eerst geïnstalleerd worden.
+Om deze containers te kunnen beheren maken we gebruik van Docker. Docker Desktop is de Docker tool die we in deze wiki als voorbeeld gebruiken. Maar voordat we verder kunnen gaan, moet Dock Desktop eerst geïnstalleerd worden.
+
+## Installatie
+Installeer Docker Desktop via de volgende link: https://www.docker.com/products/docker-desktop/
+Wanneer u de bovenstaande link volgt komt u op een pagina zoals te zien is in de eerste afbeelding. Daar kunt u "download docker desktop" aanklikken en vervolgens de versie downloaden die past bij uw besturingssysteem.
+Dit downloadt een bestand genaamd Docker Desktop Installer.exe. Zodra dit bestand volledig is gedownload, kunt u het openen. Hiermee wordt Docker Desktop op uw pc geïnstalleerd, zoals te zien is in afbeelding twee.
+
+![image](https://github.com/user-attachments/assets/f42bb102-9c5a-46ae-9403-b651155f368e)
+![image](https://github.com/user-attachments/assets/57aa63d3-cfa3-443b-aeb1-09f69eaf13ee)
+
+
 
 ## Docker Desktop
 Nadat we klaar zijn met het installeren van Docker Desktop, en het programma opstarten komen we uit op de volgende pagina, hierbij is de terminal normaal nog gesloten. De terminal kan geopende of gesloten worden met de knop Terminal die op de pagina beneden rechts gevonden kan worden. 
