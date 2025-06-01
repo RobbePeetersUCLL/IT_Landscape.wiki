@@ -71,4 +71,8 @@ Zoals eerder vemeld kunnen we ook pagina's aanmaken of aanpassen, dit kunnen we 
 
 ![image](https://github.com/user-attachments/assets/857c254b-dda5-4d8d-aa73-dea4e3475252)
 
+## Resultaat CV Pagina
+![image](https://github.com/user-attachments/assets/b498e99d-72c9-41e8-aff6-cf3944dbf49b)
+
+
 
