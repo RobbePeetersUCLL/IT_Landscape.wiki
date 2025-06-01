@@ -42,3 +42,10 @@ ga vervolgens naar docker desktop, en zoals vermeld in de docker pagina van de w
 
 ![image](https://github.com/user-attachments/assets/6cc0674f-40cd-4d1b-a658-c3cf430adedf)
 
+![image](https://github.com/user-attachments/assets/b9ed8e64-af66-4c3e-80a6-0c539eb6defe)
+
+hiermee maakt u een account aan, bewaar deze gegevens want als u verder gaat komt u terecht op een pagina waar u met deze moet inloggen, wanneer dit dan allemaal successvol is kunt u verder gaan naar het dashboard dat er zo zou moeten uitzien zoals in de afbeelding
+
+![image](https://github.com/user-attachments/assets/26c50468-21cc-4c3c-8032-f5c020a5e763)
+
+
