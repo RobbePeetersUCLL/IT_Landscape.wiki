@@ -44,7 +44,7 @@ jobs:
 
 De naam die je aan de workflow in het bestand geeft, in dit geval `CI/CD Pipeline` zal de naam zijn van de workflow in GitHub Actions. Je kunt verschillende workflows hebben dus best om dit een betekenis volle naam te geven voor als je meerdere workflows hebt. wanneer je naar de runs van een worfklow kijkt kun je er verschillende zien, zoals je in afbeelding twee kunt zien, runs die gefaald zijn zijn rood, diegene die goed waren zijn groen, en waarvan de runs nog bezig zijn zullen orangje zijn. Je kunt de runs ook een naam geven met de run-name, als je dit weglaat zal de run de naam van de push die bij de run hoort. 
 
-````
+```
 on:
   push:
     branches:
