@@ -44,10 +44,13 @@ volumes:
 ![image](https://github.com/user-attachments/assets/51280640-7075-4dfe-83fe-5416560a2503)
 
 ## Opstart
-ga vervolgens naar docker desktop, en zoals vermeld in de docker pagina van de wiki moet u het pad van de terminal veranderen naar dat van de aangemaakt folder, vervolgens voert u `docker-compose up -d` uit. Nu kunt u naar localhost surfen https://locall.host/8080/ en dat zou u moeten brengen naar de eerste afbeelding onder de tekst.
+Ga vervolgens naar Docker Desktop. Zoals vermeld in de Docker pagina van de wiki, moet u in de terminal het pad aanpassen naar de map die u zojuist hebt aangemaakt. voor daarna het volgende commando uit: `docker-compose up -d`. Ga nu naar `https://locall.host/8080/`. U zou dan terecht moeten komen op de installatiepagina van Wordpress, zoals te zien is in de eerste afbeelding hieronder.
 
-Also laatste is er de voorkeurs taal die ingesteld moet worden, en je moet een account aanmaken zoals u in de tweede afbeelding kunt zien. Deze user moet niet hetzelfde zijn als de user die u hebt gebruikt in de code van daarjuist. Zorg zeker dat je het wachtwoord kunt herhalen want dat zult u nodig hebben, want wanneer je uw account aanmaakt zal u onmiddelijk moeten inloggen met die inlog gegevens. Na dat u bent ingelogd zal u op de dashboard terecht komen zoals u ziet in afbeelding 3. Hierop zijn twee gebieden gemarkeert, als eerste het roode stuk "Op het eerste zich", als je daar op bijvoorbeeld "Berichten" klikt komt u terecht op een nieuwe pagina waar u individueel componenten kunt aanpassen, in dit voorbeeld heb ik een titel "Hallo Wereld" hernoemd naar "Hallo WordPress!"
-In de groene kader is er een optie om de website te bezoeken. Dit brengt u naar uw website en met de aangepaste titel zal die eruitzien zoals in abeelding 5
+Hier moet u starten met uw voorkeurstaal in te stellen, en een account aanmaken, zoals te zien is in de tweede afbeelding. Let op: deze gebruiker hoeft niet dezelefde te zijn als degene die u eerder in het Docker-Compose bestand hebt gebruikt. Zorg er wel voor dat u het wachtwoord onthoudt, want u moet onmiddellijk inloggen met deze gegevens nadat u het account hebt aangemaakt.
+
+Na het inloggen komt u op het wordpress dashboard, zoals weergegeben in afbeelding 3. Met 2 gebieden gemarkeerd.
+- "Op het eerste zicht" heeft een rode kader. Hierbij zijn er 3 knoppen. als je daar op bijvoorbeeld op "Berichten" klikt komt u terecht op een nieuwe pagina waar u individueel componenten kunt aanpassen, in dit voorbeeld heb ik een titel "Hallo Wereld" hernoemd naar "Hallo WordPress!". Wat dit doet komen we op terug! Je kunt ook de reacties of pagina's aanpassen maar ook hierop kom ik later terug..
+- Vervolgens is er ook de groene kader. In de groene kader is er een optie om de website te bezoeken. Dit brengt u naar uw website. Hier kunt u ook de aangepaste titel op zien op afbeelding 5.
 
 ![image](https://github.com/user-attachments/assets/6cc0674f-40cd-4d1b-a658-c3cf430adedf)
 
