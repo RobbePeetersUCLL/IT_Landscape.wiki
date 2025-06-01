@@ -65,4 +65,10 @@ Na het inloggen komt u op het wordpress dashboard, zoals weergegeben in afbeeldi
 
 
 # CV Pagina
-Also voorbeeld voeg ik er ook nog een afbeelding bij van wat ik gemaakt heb met Wordpress, een website met daarin mijn CV!
+Zoals eerder vemeld kunnen we ook pagina's aanmaken of aanpassen, dit kunnen we doen door naar de pagina's pagina te gaan. Van hieruit kunt u een patroon kiezen, ik kies nu voor die links boven in de lijst kunt zien: "Portfolio homepage"
+
+![image](https://github.com/user-attachments/assets/e38fcfc4-113c-4be2-b31d-d439d393763b)
+
+![image](https://github.com/user-attachments/assets/857c254b-dda5-4d8d-aa73-dea4e3475252)
+
+
