@@ -1,6 +1,6 @@
 # Inleiding
 
-## Installatie
+# Wordpress starten
 We starten door een nieuw folder aan te maken, hierin maken we een Docker Compose file aan.
 Waar dat er commentaar achter staat kun je aanpassen naar tekst van eigen voorkeur.
 
@@ -48,4 +48,4 @@ hiermee maakt u een account aan, bewaar deze gegevens want als u verder gaat kom
 
 ![image](https://github.com/user-attachments/assets/26c50468-21cc-4c3c-8032-f5c020a5e763)
 
-
+# CV Pagina
