@@ -5,7 +5,7 @@ In deze wiki is Wordpress de CMS tool. Ik heb gekozen voor Wordpress omdat het z
 
 # Wordpress starten
 Voordat we kunnen beginnen met het maken van een website in Wordpress, moeten we eerst een setup uitvoeren. Hiervoor maken we een nieuwe map aan met daarin een Docker Compose bestand.
-Meer informatie hierover vindt u op de wiki-pagina over Docker: 
+Meer informatie hierover vindt u op de wiki-pagina over Docker: https://github.com/RobbePeetersUCLL/IT_Landscape/wiki/Docker
 De code die in de Docker-compose moet komen kunt u hierin vinden met informatie over de variable.
 
 ```
