@@ -69,3 +69,5 @@ Wanneer dit allemaal klaar is kunnen we zoals eerder gezien de nieuwe versie ter
 
 # Docker Compose
 Docker Compose word opgesteld in een docker file met de naam docker-compose.yml
+Docker Compose zorgt ervoor dat je met meerdere containers tegelijkertijd kunt werken. Zoals in het voorbeeld in de afbeelding werkt 
+![image](https://github.com/user-attachments/assets/3bccefa1-13ba-4463-9f53-a332322df51a)
