@@ -37,3 +37,8 @@ volumes:
 ```
 
 ![image](https://github.com/user-attachments/assets/51280640-7075-4dfe-83fe-5416560a2503)
+
+ga vervolgens naar docker desktop, en zoals vermeld in de docker pagina van de wiki moet u het pad van de terminal veranderen naar dat van de aangemaakt folder, vervolgens voert u `` uit en als u dan naar de local host surft zal u terecht komen op deze pagina waar u de installatie verder zet door een taal van voorkeur te selecteren
+
+![image](https://github.com/user-attachments/assets/6cc0674f-40cd-4d1b-a658-c3cf430adedf)
+
