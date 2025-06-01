@@ -1,7 +1,7 @@
 # Inleiding
 CI/CD staat voor Continuous Integration en Continuous Delivery (of Deployment). Dit betekent dat software automatisch wordt gebouwd, getest en uitgerold.
 
-# Opzetten van een CI/CD pipeline
+# Afbeeldingen pipeline
 
 ![image](https://github.com/user-attachments/assets/0ae8f446-84e9-4980-b7e0-8ee3fe3ae335)
 
