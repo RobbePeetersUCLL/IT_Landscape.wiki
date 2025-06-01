@@ -5,7 +5,7 @@ In een pipeline zijn er ook uitbereidingen mogelijk, al zijn deze in het voorbee
 
 
 
-# Afbeeldingen pipeline
+# Afbeeldingen github actions
 
 ![image](https://github.com/user-attachments/assets/0ae8f446-84e9-4980-b7e0-8ee3fe3ae335)
 
