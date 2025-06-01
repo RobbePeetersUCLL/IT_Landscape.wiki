@@ -1,5 +1,7 @@
 # Inleiding
+CMS oftewel Content Management System. Dit staat toe om websites te maken door gebruikers die minder tot geen techniques kennis hebben. Je zult een website maken aan de hand van een interface in de plaats van code zoals HTML te gebruiken.
 
+In deze wiki is Wordpress de CMS tool die we gaan gebruiken. Ik heb gekozen voor Wordpress, dit tool is zeer beginners en gebruikers vriendelijk. Het is ook zeer populair, 63,3% van alle websites die gemaakt zijn met een CMS zijn gemaakt met Wordpress, 43.1% van alle bestaande websites. Het word onderhouden door de docker gemeenschap wat betekend dat het open source is, bij problemen kun je die altijd hier doorgeven [https://github.com/docker-library/wordpress/issues](https://github.com/docker-library/wordpress/issues?q=)
 # Wordpress starten
 We starten door een nieuw folder aan te maken, hierin maken we een Docker Compose file aan.
 Waar dat er commentaar achter staat kun je aanpassen naar tekst van eigen voorkeur.
