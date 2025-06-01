@@ -44,15 +44,22 @@ volumes:
 ![image](https://github.com/user-attachments/assets/51280640-7075-4dfe-83fe-5416560a2503)
 
 ## Opstart
+ga vervolgens naar docker desktop, en zoals vermeld in de docker pagina van de wiki moet u het pad van de terminal veranderen naar dat van de aangemaakt folder, vervolgens voert u `docker-compose up -d` uit. Nu kunt u naar localhost surfen https://locall.host/8080/ en dat zou u moeten brengen naar de eerste afbeelding onder de tekst.
 
-ga vervolgens naar docker desktop, en zoals vermeld in de docker pagina van de wiki moet u het pad van de terminal veranderen naar dat van de aangemaakt folder, vervolgens voert u `docker-compose up -d` uit en als u dan naar de local host surft zal u terecht komen op deze pagina waar u de installatie verder zet door een taal van voorkeur te selecteren
-
-hiermee maakt u een account aan, bewaar deze gegevens want als u verder gaat komt u terecht op een pagina waar u met deze moet inloggen, wanneer dit dan allemaal successvol is kunt u verder gaan naar het dashboard dat er zo zou moeten uitzien zoals in de afbeelding
+Also laatste is er de voorkeurs taal die ingesteld moet worden, en je moet een account aanmaken zoals u in de tweede afbeelding kunt zien. Deze user moet niet hetzelfde zijn als de user die u hebt gebruikt in de code van daarjuist. Zorg zeker dat je het wachtwoord kunt herhalen want dat zult u nodig hebben, want wanneer je uw account aanmaakt zal u onmiddelijk moeten inloggen met die inlog gegevens. Na dat u bent ingelogd zal u op de dashboard terecht komen zoals u ziet in afbeelding 3. Hierop zijn twee gebieden gemarkeert, als eerste het roode stuk "Op het eerste zich", als je daar op bijvoorbeeld "Berichten" klikt komt u terecht op een nieuwe pagina waar u individueel componenten kunt aanpassen, in dit voorbeeld heb ik een titel "Hallo Wereld" hernoemd naar "Hallo WordPress!"
+In de groene kader is er een optie om de website te bezoeken. Dit brengt u naar uw website en met de aangepaste titel zal die eruitzien zoals in abeelding 5
 
 ![image](https://github.com/user-attachments/assets/6cc0674f-40cd-4d1b-a658-c3cf430adedf)
 
 ![image](https://github.com/user-attachments/assets/b9ed8e64-af66-4c3e-80a6-0c539eb6defe)
 
-![image](https://github.com/user-attachments/assets/26c50468-21cc-4c3c-8032-f5c020a5e763)
+![image](https://github.com/user-attachments/assets/82598862-f620-4ed5-a930-3e20d512acd6)
+
+![image](https://github.com/user-attachments/assets/e12316b2-143d-4481-8fe5-fe467d6f2add)
+
+![image](https://github.com/user-attachments/assets/5a1bab9c-28d4-4bf8-a7ba-e6b79730ab42)
+
+
 
 # CV Pagina
+Also voorbeeld voeg ik er ook nog een afbeelding bij van wat ik gemaakt heb met Wordpress, een website met daarin mijn CV!
