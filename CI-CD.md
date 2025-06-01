@@ -1,5 +1,7 @@
 # Inleiding
-CI/CD staat voor Continuous Integration en Continuous Delivery (of Deployment). Dit betekent dat software automatisch wordt gebouwd, getest en uitgerold.
+CI/CD staat voor Continuous Integration en Continuous Delivery (of Deployment). Dit betekent dat software automatisch wordt gebouwd, getest en deployen. Door een pipeline kan een team van developers veel gemakkelijker deployments doen. Ze zijn niet meer afhankelijk van één persoon die telkens het project moet importeren en bouwen en deployen, want de pipeline doet dat voor hun.
+
+In een pipeline zijn er ook uitbereidingen mogelijk, in het voorbeeld zijn deze niet tegevoegd. Een pipeline kan automatisch testen uitvoeren op het project als deze zijn toegevoegd en afhankelijk of deze testen falen of successvol zijn de deployement stop zetten. Je kunt ook zorgen voor automatische notificaties over de status van de deployements of stukken van de deployement met informatie of dat deze succesvol waren of niet, deze notificaties kunnen gestuurd worden naar mail, discord channels of een teams groep.
 
 # Afbeeldingen pipeline
 
