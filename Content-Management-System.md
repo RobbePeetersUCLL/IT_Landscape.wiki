@@ -36,4 +36,4 @@ volumes:
   db:
 ```
 
-![image](https://github.com/user-attachments/assets/ec3a840c-df4c-47c0-8344-07417d69070b)
+![image](https://github.com/user-attachments/assets/51280640-7075-4dfe-83fe-5416560a2503)
