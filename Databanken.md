@@ -8,7 +8,7 @@ Voor dat we beginnen zullen we eerst de image van MongoDB binnen moeten halen va
 
 ![image](https://github.com/user-attachments/assets/13b1b679-b954-46fa-98a2-7783d6613e03)
 
-we controlleren met `docker ps` op welke poort dat deze image zich bevindt, het is `27017/tcp`.
+we controlleren met `docker ps` op welke poort dat deze image zich bevindt, het is 27017.
 
 ![image](https://github.com/user-attachments/assets/a76f22e2-5fb4-4d6e-8b0e-1f625910169e)
 
