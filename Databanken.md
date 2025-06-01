@@ -4,8 +4,14 @@ MongoDB is een NoSQL database. NoSQL staat voor Not only SQL, NoSQL probeert teg
 
 # Installatie
 
-Voor dat we beginnen zullen we eerst de image van MongoDB binnen moeten halen van docker hub dit doen we met een docker pull commando: `docker pull mongodb/mongodb-community-server:latest`. Vervolgens moeten we de container starten met: `docker run --name mongodb -p 27017:27017 -d mongodb/mongodb-community-server:latest`. 
-![image](https://github.com/user-attachments/assets/b76916f4-b6f0-4a3f-bee4-e72ea2304729)
+Voor dat we beginnen zullen we eerst de image van MongoDB binnen moeten halen van docker hub dit doen we met een docker pull commando: `docker pull mongodb`. Vervolgens moeten we de container starten met: `docker run -it -v mongodata:/data/db --name mongodb -d mongo`. 
+
+![image](https://github.com/user-attachments/assets/13b1b679-b954-46fa-98a2-7783d6613e03)
+
+we controlleren met `docker ps` op welke poort dat deze image zich bevindt, het is `27017/tcp`.
+
+![image](https://github.com/user-attachments/assets/a76f22e2-5fb4-4d6e-8b0e-1f625910169e)
+
 
 
 # Beheer
