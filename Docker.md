@@ -68,6 +68,7 @@ Wanneer dit allemaal klaar is kunnen we zoals eerder gezien de nieuwe versie ter
 ![image](https://github.com/user-attachments/assets/618eb067-1e0e-4d80-8f66-ddd42b642398)
 
 # Docker Compose
-Docker Compose word opgesteld in een docker file met de naam docker-compose.yml
-Docker Compose zorgt ervoor dat je met meerdere containers tegelijkertijd kunt werken. Zoals in het voorbeeld in de afbeelding werkt 
+Docker Compose word opgesteld in een docker file met de naam `docker-compose.yml`.
+Docker Compose maakt het mogelijk om met meerder tegelijkertijd te werken. In het voorbeeld in de afbeelding zie je twee containers: MySQL en Wordpress. De informatie die wordt ingesteld in de MySQL container is nodig in de Wordpress container om correct te kunnen fucntioneren.
+ 
 ![image](https://github.com/user-attachments/assets/3bccefa1-13ba-4463-9f53-a332322df51a)
