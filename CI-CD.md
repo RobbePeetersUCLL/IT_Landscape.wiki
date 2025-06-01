@@ -3,7 +3,44 @@ CI/CD staat voor Continuous Integration en Continuous Delivery (of Deployment). 
 
 In een pipeline zijn er ook uitbereidingen mogelijk, al zijn deze in het voorbeeld niet toegevoegd. Een pipeline kan bijvoorbeeld automatisch testen uitvoeren op het project (als de testen zijn toegevoegd), en afhankelijk of deze testen slagen of falen , de deoployment stopzetten. zijn verlopen. Deze meldingen kunnen verstuurd worden via mail, discord kanalen of een teams groep.
 
+Voor deze pagina van de wiki is er ook een github action file aangemaakt op een image in de repository van deze wiki. Hiervoor was heb ik het bestand van de docker introductie hergebruikt. Ik heb hierin een nieuwe folder toegevoegde `.github\workflows` met daarin een nieuw bestand genaamd github-actions.yml. Dat is het bestand dat de build in workflow van github naar zal luisteren waanneer een code wordt gepushed. Je kan ook modules toevoegen in de bestanden met andere taken zoals bijvoorbeeld om te test. De code die werdt toegevoegd:
 
+```
+name: CI/CD Pipeline
+run-name: GitHub Actions Docker Build
+permissions:
+  contents: read
+  packages: write
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v2
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.token }}
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v2
+
+      - name: Build Docker Image
+        run: docker build -t ghcr.io/robbepeetersucll/it_landscape:latest -f Dockerfile .
+
+      - name: Push Docker Image
+        run: docker push ghcr.io/robbepeetersucll/it_landscape:latest
+
+```
 
 # Afbeeldingen github actions
 
