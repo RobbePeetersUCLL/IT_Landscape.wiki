@@ -3,7 +3,10 @@ CI/CD staat voor Continuous Integration en Continuous Delivery (of Deployment). 
 
 # Opzetten van een CI/CD pipeline
 
-![image](https://github.com/user-attachments/assets/16537171-c5f3-49b9-96ab-e29d094fd0a7)
+![image](https://github.com/user-attachments/assets/32d174f7-dc2a-43d1-80aa-7e2811ca46bf)
 
 ![image](https://github.com/user-attachments/assets/351b243b-e511-4eac-9b0d-418dcb4cfe9f)
+
+![image](https://github.com/user-attachments/assets/fab65240-e217-4606-9a2c-d54cb28567c6)
+
 
