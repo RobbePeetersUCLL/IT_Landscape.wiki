@@ -21,6 +21,7 @@ Zoals je kunt zien in de foto heb ik de pagina in twee stukken opgedeeld, het ee
 Met de Search bar kan je ook gemakkelijk opzoek naar een specifieke container. 
 
 ## 2. De Terminal
+### Containers starten
 Daarjuist hadden we al gezien hoe dat we de terminal moesten openen. Je hebt de terminal nodig voor containers op te starten, dit doe je aan de hand van een commando. 
 `docker run -dp 80:80 docker/getting-started`
 Dit commando kunnen we in 4 stukken opdelen:
@@ -30,7 +31,17 @@ Dit commando kunnen we in 4 stukken opdelen:
 4. `docker/getting-started` geeft aan welke image er moet worden gebruikt. Hiervoor moeten we naar de volgende pagina in het dashboard gaan waar we de images kunnen vinden. In het geval van het voorbeeld noemt de image getting-started.
 
 ![image](https://github.com/user-attachments/assets/a8ca5bbb-c26b-4424-baa0-ca7a3ff7181f)
-De rest van de pagina's in Docker Desktop zijn nu nog niet van belang.
+
+### Containers vinden
+In de terminal kun je ook het commando `docker ps` uitvoeren. Wanneer je dit commando uitvoert, krijg je een resultaat terug krijgen zoals je in de afbeelding kunt zien. Het toont alle containers die draaien op het besturingssysteem draaien, samen met informatie zoals hun naam, ID, wanneer ze zijn aangemaakt en hoe lang ze al draaien.
+
+![image](https://github.com/user-attachments/assets/37230e61-512d-43ab-83fb-4c46d4fb9818)
+
+### Containers stoppen
+In de terminal is er natuurlijk ook een manier om een container te stoppen. Dit kun je doen met het eenvoudige commando `docker stop`, gevolgd door de naam of het ID van een container, dat je terug kunt vinden met `docker ps`.
+Zoals u in de afbeelding kunt zien: wanneer ik dit commando uitvoer op de twee containers die actief waren en vervolgens controleer of ze nog draaien, zullen ze niet meer gevonden worden.
+
+![image](https://github.com/user-attachments/assets/5d3b3a68-e9d4-488a-9bdc-3a4f7591a55d)
 
 # Dockerfile
 In de vorige stukken hebben we gezien he wat containers zijn en hoe we die kunnen opstarten. Maar we moeten natuurlijk ook containers kunnen aanmaken en updaten. Hiervoor hebben we eerst een project nodig, wanneer we dit hebben moeten we in die file een nieuw bestand toevoegen genaamd Dockerfile.
