@@ -51,7 +51,7 @@ on:
       - main
 ```
 
-Op deze manier kun je zorgen dat de workflow enkel wordt uitgevoerd als eer een push is naar de main, je kunt hier verschillende branches of acties instellen zoals een merge of op een test branches. Elke workflow heeft jobs, die kan er meerdere hebben, in dit voorbeeld is er maar één, de build job. 
+Op deze manier kun je zorgen dat de workflow enkel wordt uitgevoerd als eer een push is naar de main, je kunt hier verschillende branches of acties instellen zoals een merge of op een test branches. Elke workflow heeft jobs, die kan er meerdere hebben, in dit voorbeeld is er maar één, de build job. Deze code zal eerst kijken of er verandering zijn aangebracht in de code, vervolgens inloggen op github aan de hand van de github author variable en een automatische gegenereerde token om te voorkomen dat andere zomaar aanpassing maken in mijn image. Je kunt ook de gegevens direct in het bestand plaatsen maar dit is niet veilig of gebruik maken van .env files of github secrets bij settings. De secrets.token is een secret die github automatisch onderhoud maar heeft wel permissies nodig die bovenaan in het bestand werden ingesteld. As alles successvol is en de workflow succesvol is kun je in de actions in het rapport allemaal checks zien. En als alles goed ging zou bij GitHub Packages nu ook een package moeten komen te staan die automatisch wordt aangepaast bij een push naar de main branch.
 
 # Afbeeldingen github actions
 
