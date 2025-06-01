@@ -4,8 +4,9 @@ CMS, oftewel Content Management System, maakt het mogelijk om websites te maken 
 In deze wiki is Wordpress de CMS tool. Ik heb gekozen voor Wordpress omdat het zeer beginners en gebruikers vriendelijk is. Daarnaast is het ook zeer populair: 63,3% van alle websites die met een CMS zijn gemaakt, zijn gebouwd met Wordpress, wat neerkomt op 43.1% van alle bestaande websites. Dit maakt het zeer onwaarschijnlijk dat het ineens zal verdwijnen. Wordpress wordt onderhouden door de Docker gemeenschap, wat betekend dat het open source is. Bij problemen kun je die altijd melden via: [https://github.com/docker-library/wordpress/issues](https://github.com/docker-library/wordpress/issues?q=)
 
 # Wordpress starten
-We starten door een nieuw folder aan te maken, hierin maken we een Docker Compose file aan.
-Waar dat er commentaar achter staat kun je aanpassen naar tekst van eigen voorkeur.
+Voordat we kunnen beginnen met het maken van een website in Wordpress, moeten we eerst een setup uitvoeren. Hiervoor maken we een nieuwe map aan met daarin een Docker Compose bestand.
+Meer informatie hierover vindt u op de wiki-pagina over Docker: 
+De code die in de Docker-compose moet komen kunt u hierin vinden met informatie over de variable.
 
 ```
 services:
