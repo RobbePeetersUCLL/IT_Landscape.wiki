@@ -1,1 +1,5 @@
-Hier komt de wiki over het hoofdstuk Databanken
+# Inleiding
+
+# Installatie
+
+# Beheer
